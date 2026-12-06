@@ -1,6 +1,6 @@
 {
   "name": "@faustwave/audio-file",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read, describe and write WAV files: every PCM variant read as Float32 planes and metadata; whole files written as 32-bit float or dithered 16-bit. Pure TypeScript, no dependencies, no DOM, no Node.",
   "keywords": ["wav", "riff", "wave", "audio", "pcm", "decode", "encode"],
   "homepage": "https://github.com/crafics/faustwave-audio-file",

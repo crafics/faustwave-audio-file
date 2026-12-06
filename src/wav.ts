@@ -269,7 +269,7 @@ export function encodeWavHeader(spec: WavHeaderSpec): Uint8Array {
 /** A whole WAV file of `audio`: 32-bit float as it is, or 16-bit PCM with triangular dither of one LSB (the
  *  quantization noise stays noise, not distortion on quiet tails; `random` for a test) — the header encodeWavHeader's. */
 export function encodeWav(
-  audio: Pick<DecodedAudio, 'sampleRate' | 'channels'>,
+  audio: { sampleRate: number; channels: readonly Float32Array[] },
   sampleFormat: WavHeaderSpec['sampleFormat'],
   random: () => number = Math.random,
 ): Uint8Array {
