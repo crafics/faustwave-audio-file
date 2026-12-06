@@ -1,0 +1,35 @@
+{
+  "name": "@faustwave/audio-file",
+  "version": "0.1.0",
+  "description": "Read, describe and write WAV files: every PCM variant read as Float32 planes and metadata; whole files written as 32-bit float or dithered 16-bit. Pure TypeScript, no dependencies, no DOM, no Node.",
+  "keywords": ["wav", "riff", "wave", "audio", "pcm", "decode", "encode"],
+  "homepage": "https://github.com/crafics/faustwave-audio-file",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crafics/faustwave-audio-file.git"
+  },
+  "bugs": "https://github.com/crafics/faustwave-audio-file/issues",
+  "author": "Mani Weber",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "src"],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\" && tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.0"
+  }
+}
